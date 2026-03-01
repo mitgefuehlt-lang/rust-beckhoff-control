@@ -7,7 +7,7 @@ edition = "2024"
 workspace = true
 
 [dependencies]
-anyhow = "1.0.100"
+anyhow = "1.0.102"
 pnet = "0.34.0"
 
 axum = "0.8.6"
